@@ -47,8 +47,6 @@
 - Smart India Hackathon 2025 – Final Selection
 
 ## 🤝 Connect With Me
-
-- LinkedIn: YOUR_LINKEDIN_URL
-- Portfolio: [Visit My Portfolio](https://portfolio-mauve-seven-4voory4rx5.vercel.app/)
-- GitHub: [NagurBaji-1248](https://github.com/NagurBaji-1248)
 - Email: nagurbaji.2006@gmail.com
+- GitHub: [NagurBaji-1248](https://github.com/NagurBaji-1248)
+
